@@ -29,8 +29,8 @@ void Game::play()
 
         if (playerGuess < randomNumber) {
             cout << "Your guess is too small" << endl;
-        // } else if (playerGuess > randomNumber) {
-        //     cout << "Your guess is too big" << endl;
+        } else if (playerGuess > randomNumber) {
+             cout << "Your guess is too big" << endl;
         } else {
             cout << "Your quess is right = " << playerGuess << endl;
             break;
